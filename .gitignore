@@ -1,0 +1,28 @@
+# ─── PHP / XAMPP ───────────────────────────────────────────
+# Bỏ qua file cấu hình môi trường cục bộ (nếu có)
+config/local.php
+.env
+
+# ─── Database ──────────────────────────────────────────────
+# KHÔNG bỏ qua file SQL — cần commit để người khác có thể import
+# (file quanlydonhang_full.sql và schema.sql sẽ được commit)
+
+# ─── Uploads (ảnh người dùng upload — không commit) ────────
+assets/uploads/
+
+# ─── OS & Editor ───────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+
+# ─── IDE ───────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ─── Logs ──────────────────────────────────────────────────
+*.log
+/logs/
